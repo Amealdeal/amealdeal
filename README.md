@@ -1,3 +1,4 @@
+[![Typing SVG](https://readme-typing-svg.demolab.com?font=ICELAND&letterSpacing=-1px&duration=3000&pause=500&color=6DD72C&center=true&width=435&lines=They're+all+so+adorable+%3E_%3C)](https://git.io/typing-svg)
 ![Yo](https://i.pinimg.com/originals/21/98/ac/2198acd90776c336f3c38dc418120645.gif)
 
 <!--
