@@ -1,4 +1,4 @@
-## Hi there 👋
+![Yo](https://i.pinimg.com/originals/21/98/ac/2198acd90776c336f3c38dc418120645.gif)
 
 <!--
 **Amealdeal/amealdeal** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
